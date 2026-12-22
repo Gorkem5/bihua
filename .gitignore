@@ -1,0 +1,28 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Test / coverage
+*.test
+*.out
+coverage.txt
+coverage.html
+coverage.xml
+cover.out
+coverage/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Generated sheets
+out/
+
+# Generated SVGs at repo root only (examples/ is kept)
+/*.svg
