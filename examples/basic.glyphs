@@ -1,0 +1,81 @@
+# Basic characters, hand drawn on a 0..100 grid (y points down).
+# Stroke order follows the usual Chinese convention.
+
+char 一 "one" strokes=1
+  heng M 12 50 L 88 50
+end
+
+char 二 "two" strokes=2
+  heng M 26 34 L 74 34
+  heng M 12 68 L 88 68
+end
+
+char 三 "three" strokes=3
+  heng M 28 24 L 72 24
+  heng M 36 50 L 64 50
+  heng M 12 76 L 88 76
+end
+
+char 十 "ten" strokes=2
+  heng M 12 52 L 88 52
+  shu  M 50 12 L 50 90
+end
+
+char 人 "person" strokes=2
+  pie M 48 14 Q 44 62 14 88
+  na  M 42 46 Q 62 72 88 88
+end
+
+char 大 "big" strokes=3
+  heng M 12 38 L 88 38
+  pie  M 52 12 Q 46 62 14 88
+  na   M 46 42 Q 64 70 88 88
+end
+
+char 口 "mouth" strokes=3
+  shu     M 24 28 L 24 78
+  hengzhe M 24 28 L 76 28 L 76 78
+  heng    M 24 78 L 76 78
+end
+
+char 日 "sun" strokes=4
+  shu     M 28 14 L 28 86
+  hengzhe M 28 14 L 72 14 L 72 86
+  heng    M 28 50 L 72 50
+  heng    M 28 86 L 72 86
+end
+
+char 木 "tree" strokes=4
+  heng M 12 38 L 88 38
+  shu  M 50 12 L 50 90
+  pie  M 48 44 Q 36 68 14 84
+  na   M 52 44 Q 64 68 88 84
+end
+
+char 山 "mountain" strokes=3
+  shu    M 50 14 L 50 78
+  shuzhe M 22 40 L 22 82 L 78 82
+  shu    M 78 40 L 78 82
+end
+
+char 川 "river" strokes=3
+  pie M 24 20 Q 22 55 14 82
+  shu M 50 14 L 50 86
+  shu M 78 14 L 78 86
+end
+
+char 火 "fire" strokes=4
+  dian M 32 30 L 22 42
+  pie  M 74 28 Q 72 40 62 50
+  pie  M 50 16 Q 46 62 14 88
+  na   M 42 48 Q 62 72 88 88
+end
+
+# has all the basic stroke types in 5 strokes
+char 永 "eternity" strokes=5
+  dian       M 50 8 L 58 18
+  hengzhegou M 22 32 L 76 32 L 64 44
+  shugou     M 50 24 L 50 80 L 36 72
+  pie        M 48 40 Q 36 62 14 76
+  na         M 52 40 Q 66 62 88 80
+end
