@@ -38,9 +38,20 @@ func TestParse(t *testing.T) {
 	}
 }
 
+func TestHashInName(t *testing.T) {
+	gs, err := Parse(strings.NewReader("char 一 \"item #1\" # real comment\n heng M 10 50 L 90 50\nend\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if gs[0].Name != "item #1" {
+		t.Errorf("name = %q", gs[0].Name)
+	}
+}
+
 func TestParseErrors(t *testing.T) {
 	cases := map[string]string{
 		"junk before char": "hello\n",
+		"stroke outside":   " heng M 0 0 L 1 1\n",
 		"missing end":      "char 一\n heng M 0 0 L 1 1\n",
 		"bad count":        "char 一 strokes=x\nend\n",
 		"unterminated":     "char 一 \"abc\nend\n",

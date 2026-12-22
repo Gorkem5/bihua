@@ -49,10 +49,7 @@ func Parse(r io.Reader) ([]Glyph, error) {
 		if line == "" || strings.HasPrefix(line, "#") {
 			continue
 		}
-		// allow trailing comments
-		if i := strings.Index(line, " #"); i >= 0 {
-			line = strings.TrimSpace(line[:i])
-		}
+		line = stripComment(line)
 
 		if cur == nil {
 			if !strings.HasPrefix(line, "char ") {
@@ -87,6 +84,20 @@ func Parse(r io.Reader) ([]Glyph, error) {
 		return nil, &ParseError{cur.Line, "glyph " + string(cur.Char) + " is missing 'end'"}
 	}
 	return out, nil
+}
+
+// stripComment cuts a trailing " # ..." but leaves '#' inside quotes alone.
+func stripComment(line string) string {
+	inQuote := false
+	for i, c := range line {
+		switch {
+		case c == '"':
+			inQuote = !inQuote
+		case c == '#' && !inQuote && i > 0 && line[i-1] == ' ':
+			return strings.TrimSpace(line[:i])
+		}
+	}
+	return line
 }
 
 func parseHeader(s string, line int) (*Glyph, error) {
