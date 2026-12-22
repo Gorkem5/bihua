@@ -8,6 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
+	"github.com/Gorkem5/bihua/internal/check"
 	"github.com/Gorkem5/bihua/internal/glyph"
 	"github.com/Gorkem5/bihua/internal/sheet"
 )
@@ -16,6 +17,7 @@ const usage = `bihua - stroke order practice sheets
 
 usage:
   bihua list  <glyph file>
+  bihua check <glyph file>
   bihua sheet [flags] <glyph file>
 
 run "bihua sheet -h" for the sheet flags
@@ -35,6 +37,8 @@ func run(args []string, stdout, stderr io.Writer) int {
 		return cmdList(args[1:], stdout, stderr)
 	case "sheet":
 		return cmdSheet(args[1:], stdout, stderr)
+	case "check":
+		return cmdCheck(args[1:], stdout, stderr)
 	case "-h", "--help", "help":
 		fmt.Fprint(stdout, usage)
 		return 0
@@ -68,6 +72,29 @@ func cmdList(args []string, stdout, stderr io.Writer) int {
 	}
 	for _, g := range gs {
 		fmt.Fprintf(stdout, "%c  %d strokes  %s\n", g.Char, len(g.Strokes), g.Name)
+	}
+	return 0
+}
+
+func cmdCheck(args []string, stdout, stderr io.Writer) int {
+	if len(args) != 1 {
+		fmt.Fprintln(stderr, "usage: bihua check <glyph file>")
+		return 2
+	}
+	gs, err := load(args[0])
+	if err != nil {
+		fmt.Fprintln(stderr, "bihua:", err)
+		return 1
+	}
+	ps := check.Glyphs(gs)
+	for _, p := range ps {
+		fmt.Fprintf(stdout, "%s:%d: %s: %c: %s\n", args[0], p.Line, p.Sev, p.Char, p.Msg)
+	}
+	if check.HasErrors(ps) {
+		return 1
+	}
+	if len(ps) == 0 {
+		fmt.Fprintf(stdout, "%s: %d glyphs ok\n", args[0], len(gs))
 	}
 	return 0
 }

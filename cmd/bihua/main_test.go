@@ -26,6 +26,20 @@ func TestList(t *testing.T) {
 	}
 }
 
+func TestCheck(t *testing.T) {
+	code, out, _ := runCmd("check", glyphs)
+	if code != 0 || !strings.Contains(out, "glyphs ok") {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+
+	bad := filepath.Join(t.TempDir(), "bad.glyphs")
+	os.WriteFile(bad, []byte("char 一 strokes=3\n heng M 10 50 L 90 50\nend\n"), 0o644)
+	code, out, _ = runCmd("check", bad)
+	if code != 1 || !strings.Contains(out, "bad.glyphs:1: error: 一:") {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+}
+
 func TestSheetWritesFiles(t *testing.T) {
 	dir := t.TempDir()
 	prefix := filepath.Join(dir, "out")
