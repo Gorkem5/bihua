@@ -26,6 +26,44 @@ func TestList(t *testing.T) {
 	}
 }
 
+func TestCheck(t *testing.T) {
+	code, out, _ := runCmd("check", glyphs)
+	if code != 0 || !strings.Contains(out, "glyphs ok") {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+
+	bad := filepath.Join(t.TempDir(), "bad.glyphs")
+	os.WriteFile(bad, []byte("char 一 strokes=3\n heng M 10 50 L 90 50\nend\n"), 0o644)
+	code, out, _ = runCmd("check", bad)
+	if code != 1 || !strings.Contains(out, "bad.glyphs:1: error: 一:") {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+}
+
+func TestCheckWarningOnly(t *testing.T) {
+	f := filepath.Join(t.TempDir(), "w.glyphs")
+	os.WriteFile(f, []byte("char 丶\n dian M 50 50 L 51 51\nend\n"), 0o644)
+	code, out, _ := runCmd("check", f)
+	if code != 0 || !strings.Contains(out, "warning") {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+}
+
+func TestSheetFirstDuplicateWins(t *testing.T) {
+	dir := t.TempDir()
+	f := filepath.Join(dir, "d.glyphs")
+	src := "char 一\n heng M 10 50 L 90 50\nend\nchar 一\n heng M 10 40 L 90 40\n heng M 10 60 L 90 60\nend\n"
+	os.WriteFile(f, []byte(src), 0o644)
+	prefix := filepath.Join(dir, "d")
+	if code, _, errs := runCmd("sheet", "-chars", "一", "-o", prefix, f); code != 0 {
+		t.Fatal(errs)
+	}
+	data, _ := os.ReadFile(prefix + "-01.svg")
+	if !strings.Contains(string(data), "1 stroke:") {
+		t.Error("second definition was used")
+	}
+}
+
 func TestSheetWritesFiles(t *testing.T) {
 	dir := t.TempDir()
 	prefix := filepath.Join(dir, "out")
