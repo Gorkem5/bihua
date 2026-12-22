@@ -52,6 +52,7 @@ char 木 "tree" strokes=4
   na   M 52 44 Q 64 68 88 84
 end
 
+# the side strokes are shorter than the middle one on purpose
 char 山 "mountain" strokes=3
   shu    M 50 14 L 50 78
   shuzhe M 22 40 L 22 82 L 78 82
@@ -71,7 +72,8 @@ char 火 "fire" strokes=4
   na   M 42 48 Q 62 72 88 88
 end
 
-# has all the basic stroke types in 5 strokes
+# the classic "eight principles" character, though only 5 strokes here
+# (no ti, and the hooks are part of hengzhegou / shugou)
 char 永 "eternity" strokes=5
   dian       M 50 8 L 58 18
   hengzhegou M 22 32 L 76 32 L 64 44
