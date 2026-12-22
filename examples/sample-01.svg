@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210.00mm" height="297.00mm" viewBox="0 0 210.00 297.00">
+<rect width="210.00" height="297.00" fill="white"/>
+<text x="12.00" y="16.00" font-size="5" font-family="sans-serif" fill="#222">Stroke order practice</text>
+<text x="198.00" y="291.00" font-size="3" font-family="sans-serif" fill="#888" text-anchor="end">1 / 1</text>
+<text x="25.00" y="25.40" font-size="3.6" font-family="'Noto Sans CJK SC', 'Noto Sans CJK JP', sans-serif" fill="#333">永  eternity - 5 strokes: dian hengzhegou shugou pie na</text>
+<rect x="25.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="35.00" y1="27.00" x2="35.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="25.00" y1="37.00" x2="45.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M35 29.94 L 36.34 31.62" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35.00" cy="29.94" r="0.50" fill="#d12020"/>
+<text x="35.91" y="29.17" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<path d="M30.3 33.98 L 39.37 33.98 L 37.35 35.99" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="30.30" cy="33.98" r="0.50" fill="#d12020"/>
+<text x="29.50" y="33.16" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">2</text>
+<path d="M35 32.63 L 35 42.04 L 32.65 40.7" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35.00" cy="32.63" r="0.50" fill="#d12020"/>
+<text x="36.80" y="32.81" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">3</text>
+<path d="M34.66 35.32 Q 32.65 39.02 28.95 41.37" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34.66" cy="35.32" r="0.50" fill="#d12020"/>
+<text x="36.63" y="36.46" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">4</text>
+<path d="M35.34 35.32 Q 37.69 39.02 41.38 42.04" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35.34" cy="35.32" r="0.50" fill="#d12020"/>
+<text x="36.43" y="34.66" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">5</text>
+<rect x="45.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="55.00" y1="27.00" x2="55.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="45.00" y1="37.00" x2="65.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M55 29.94 L 56.34 31.62" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="55.00" cy="29.94" r="0.50" fill="#d12020"/>
+<text x="55.91" y="29.17" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<rect x="65.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="75.00" y1="27.00" x2="75.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="65.00" y1="37.00" x2="85.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M75 29.94 L 76.34 31.62" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70.3 33.98 L 79.37 33.98 L 77.35 35.99" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70.30" cy="33.98" r="0.50" fill="#d12020"/>
+<text x="69.50" y="33.16" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">2</text>
+<rect x="85.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="95.00" y1="27.00" x2="95.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="85.00" y1="37.00" x2="105.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M95 29.94 L 96.34 31.62" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90.3 33.98 L 99.37 33.98 L 97.35 35.99" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 32.63 L 95 42.04 L 92.65 40.7" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="95.00" cy="32.63" r="0.50" fill="#d12020"/>
+<text x="96.80" y="32.81" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">3</text>
+<rect x="105.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="115.00" y1="27.00" x2="115.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="105.00" y1="37.00" x2="125.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M115 29.94 L 116.34 31.62" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110.3 33.98 L 119.37 33.98 L 117.35 35.99" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M115 32.63 L 115 42.04 L 112.65 40.7" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.66 35.32 Q 112.65 39.02 108.95 41.37" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="114.66" cy="35.32" r="0.50" fill="#d12020"/>
+<text x="116.63" y="36.46" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">4</text>
+<rect x="125.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="135.00" y1="27.00" x2="135.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="125.00" y1="37.00" x2="145.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M135 29.94 L 136.34 31.62" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.3 33.98 L 139.37 33.98 L 137.35 35.99" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M135 32.63 L 135 42.04 L 132.65 40.7" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134.66 35.32 Q 132.65 39.02 128.95 41.37" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M135.34 35.32 Q 137.69 39.02 141.38 42.04" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="135.34" cy="35.32" r="0.50" fill="#d12020"/>
+<text x="136.43" y="34.66" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">5</text>
+<rect x="145.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="155.00" y1="27.00" x2="155.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="145.00" y1="37.00" x2="165.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M155 29.94 L 156.34 31.62" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150.3 33.98 L 159.37 33.98 L 157.35 35.99" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155 32.63 L 155 42.04 L 152.65 40.7" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154.66 35.32 Q 152.65 39.02 148.95 41.37" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.34 35.32 Q 157.69 39.02 161.38 42.04" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="165.00" y="27.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="175.00" y1="27.00" x2="175.00" y2="47.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="165.00" y1="37.00" x2="185.00" y2="37.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M175 29.94 L 176.34 31.62" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170.3 33.98 L 179.37 33.98 L 177.35 35.99" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175 32.63 L 175 42.04 L 172.65 40.7" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174.66 35.32 Q 172.65 39.02 168.95 41.37" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175.34 35.32 Q 177.69 39.02 181.38 42.04" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="25.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="35.00" y1="47.00" x2="35.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="25.00" y1="57.00" x2="45.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M35 49.94 L 36.34 51.62" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.3 53.98 L 39.37 53.98 L 37.35 55.99" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 52.63 L 35 62.04 L 32.65 60.7" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.66 55.32 Q 32.65 59.02 28.95 61.37" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.34 55.32 Q 37.69 59.02 41.38 62.04" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="45.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="55.00" y1="47.00" x2="55.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="45.00" y1="57.00" x2="65.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M55 49.94 L 56.34 51.62" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.3 53.98 L 59.37 53.98 L 57.35 55.99" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 52.63 L 55 62.04 L 52.65 60.7" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.66 55.32 Q 52.65 59.02 48.95 61.37" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.34 55.32 Q 57.69 59.02 61.38 62.04" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="75.00" y1="47.00" x2="75.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="65.00" y1="57.00" x2="85.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="85.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="95.00" y1="47.00" x2="95.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="85.00" y1="57.00" x2="105.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="105.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="115.00" y1="47.00" x2="115.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="105.00" y1="57.00" x2="125.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="125.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="135.00" y1="47.00" x2="135.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="125.00" y1="57.00" x2="145.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="145.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="155.00" y1="47.00" x2="155.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="145.00" y1="57.00" x2="165.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="165.00" y="47.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="175.00" y1="47.00" x2="175.00" y2="67.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="165.00" y1="57.00" x2="185.00" y2="57.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<text x="25.00" y="73.40" font-size="3.6" font-family="'Noto Sans CJK SC', 'Noto Sans CJK JP', sans-serif" fill="#333">大  big - 3 strokes: heng pie na</text>
+<rect x="25.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="35.00" y1="75.00" x2="35.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="25.00" y1="85.00" x2="45.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M28.62 82.98 L 41.38 82.98" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28.62" cy="82.98" r="0.50" fill="#d12020"/>
+<text x="27.82" y="82.16" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<path d="M35.34 78.62 Q 34.33 87.02 28.95 91.38" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35.34" cy="78.62" r="0.50" fill="#d12020"/>
+<text x="37.22" y="79.02" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">2</text>
+<path d="M34.33 83.66 Q 37.35 88.36 41.38 91.38" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34.33" cy="83.66" r="0.50" fill="#d12020"/>
+<text x="35.41" y="82.99" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">3</text>
+<rect x="45.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="55.00" y1="75.00" x2="55.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="45.00" y1="85.00" x2="65.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M48.62 82.98 L 61.38 82.98" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48.62" cy="82.98" r="0.50" fill="#d12020"/>
+<text x="47.82" y="82.16" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<rect x="65.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="75.00" y1="75.00" x2="75.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="65.00" y1="85.00" x2="85.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M68.62 82.98 L 81.38 82.98" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75.34 78.62 Q 74.33 87.02 68.95 91.38" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="75.34" cy="78.62" r="0.50" fill="#d12020"/>
+<text x="77.22" y="79.02" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">2</text>
+<rect x="85.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="95.00" y1="75.00" x2="95.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="85.00" y1="85.00" x2="105.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M88.62 82.98 L 101.38 82.98" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95.34 78.62 Q 94.33 87.02 88.95 91.38" fill="none" stroke="#555555" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94.33 83.66 Q 97.35 88.36 101.38 91.38" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="94.33" cy="83.66" r="0.50" fill="#d12020"/>
+<text x="95.41" y="82.99" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">3</text>
+<rect x="105.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="115.00" y1="75.00" x2="115.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="105.00" y1="85.00" x2="125.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M108.62 82.98 L 121.38 82.98" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M115.34 78.62 Q 114.33 87.02 108.95 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.33 83.66 Q 117.35 88.36 121.38 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="125.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="135.00" y1="75.00" x2="135.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="125.00" y1="85.00" x2="145.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M128.62 82.98 L 141.38 82.98" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M135.34 78.62 Q 134.33 87.02 128.95 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134.33 83.66 Q 137.35 88.36 141.38 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="145.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="155.00" y1="75.00" x2="155.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="145.00" y1="85.00" x2="165.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M148.62 82.98 L 161.38 82.98" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M155.34 78.62 Q 154.33 87.02 148.95 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154.33 83.66 Q 157.35 88.36 161.38 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="165.00" y="75.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="175.00" y1="75.00" x2="175.00" y2="95.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="165.00" y1="85.00" x2="185.00" y2="85.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M168.62 82.98 L 181.38 82.98" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M175.34 78.62 Q 174.33 87.02 168.95 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174.33 83.66 Q 177.35 88.36 181.38 91.38" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="25.00" y="101.40" font-size="3.6" font-family="'Noto Sans CJK SC', 'Noto Sans CJK JP', sans-serif" fill="#333">一  one - 1 stroke: heng</text>
+<rect x="25.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="35.00" y1="103.00" x2="35.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="25.00" y1="113.00" x2="45.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M28.62 113 L 41.38 113" fill="none" stroke="#1a1a1a" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28.62" cy="113.00" r="0.50" fill="#d12020"/>
+<text x="27.82" y="112.18" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<rect x="45.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="55.00" y1="103.00" x2="55.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="45.00" y1="113.00" x2="65.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M48.62 113 L 61.38 113" fill="none" stroke="#d12020" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48.62" cy="113.00" r="0.50" fill="#d12020"/>
+<text x="47.82" y="112.18" font-size="2.80" fill="#d12020" font-family="sans-serif" text-anchor="middle">1</text>
+<rect x="65.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="75.00" y1="103.00" x2="75.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="65.00" y1="113.00" x2="85.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M68.62 113 L 81.38 113" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="85.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="95.00" y1="103.00" x2="95.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="85.00" y1="113.00" x2="105.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M88.62 113 L 101.38 113" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="105.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="115.00" y1="103.00" x2="115.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="105.00" y1="113.00" x2="125.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M108.62 113 L 121.38 113" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="125.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="135.00" y1="103.00" x2="135.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="125.00" y1="113.00" x2="145.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<path d="M128.62 113 L 141.38 113" fill="none" stroke="#d0d0d0" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="145.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="155.00" y1="103.00" x2="155.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="145.00" y1="113.00" x2="165.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<rect x="165.00" y="103.00" width="20.00" height="20.00" fill="none" stroke="#b34b4b" stroke-width="0.35"/>
+<line x1="175.00" y1="103.00" x2="175.00" y2="123.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+<line x1="165.00" y1="113.00" x2="185.00" y2="113.00" stroke="#d9a3a3" stroke-width="0.2" stroke-dasharray="1.2 0.9"/>
+</svg>
