@@ -2,7 +2,9 @@ package sheet
 
 import (
 	"encoding/xml"
+	"errors"
 	"fmt"
+	"io"
 	"strings"
 	"testing"
 
@@ -25,7 +27,7 @@ func wellFormed(t *testing.T, doc string) {
 	for {
 		_, err := d.Token()
 		if err != nil {
-			if err.Error() == "EOF" {
+			if errors.Is(err, io.EOF) {
 				return
 			}
 			t.Fatalf("bad xml: %v", err)
@@ -78,6 +80,18 @@ func TestRowWraps(t *testing.T) {
 	}
 	if n := strings.Count(pages[0], "<rect x="); n != 9 {
 		t.Errorf("expected 9 cells, got %d", n)
+	}
+}
+
+func TestCaptionSingular(t *testing.T) {
+	gs, _ := glyph.Parse(strings.NewReader("char 一 \"one\"\n heng M 12 50 L 88 50\nend\n"))
+	c, _ := FromGlyph(gs[0])
+	pages, err := Render([]Char{c}, DefaultOptions())
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(pages[0], "1 stroke:") {
+		t.Error("expected singular caption")
 	}
 }
 

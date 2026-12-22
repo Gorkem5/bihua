@@ -145,7 +145,11 @@ func caption(sb *strings.Builder, x, y float64, c Char) {
 	if c.Name != "" {
 		text += "  " + c.Name
 	}
-	text += fmt.Sprintf(" - %d strokes: %s", len(c.Strokes), strings.Join(kinds, " "))
+	noun := "strokes"
+	if len(c.Strokes) == 1 {
+		noun = "stroke"
+	}
+	text += fmt.Sprintf(" - %d %s: %s", len(c.Strokes), noun, strings.Join(kinds, " "))
 	fmt.Fprintf(sb, `<text x="%s" y="%s" font-size="3.6" font-family="'Noto Sans CJK SC', 'Noto Sans CJK JP', sans-serif" fill="#333">%s</text>`+"\n",
 		f(x), f(y+captionH-1.6), html.EscapeString(text))
 }
