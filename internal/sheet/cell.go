@@ -2,6 +2,7 @@ package sheet
 
 import (
 	"fmt"
+	"math"
 	"strconv"
 	"strings"
 
@@ -87,12 +88,13 @@ func drawCell(sb *strings.Builder, x, y, size float64, grid Grid, mode Mode, c C
 	scale := (size - 2*pad) / 100
 	ox, oy := x+pad, y+pad
 	width := size * 0.05
+	fr := frame{x: x, y: y, size: size, ox: ox, oy: oy, scale: scale}
 
 	switch mode {
 	case ModeRef:
 		for i, s := range c.Strokes {
 			strokePath(sb, s, ox, oy, scale, width, colInk)
-			number(sb, s, i+1, ox, oy, scale, size)
+			number(sb, s, i+1, fr)
 		}
 	case ModeStep:
 		if upto > len(c.Strokes) {
@@ -109,7 +111,7 @@ func drawCell(sb *strings.Builder, x, y, size float64, grid Grid, mode Mode, c C
 			strokePath(sb, c.Strokes[i], ox, oy, scale, width, col)
 		}
 		if upto > 0 {
-			number(sb, c.Strokes[upto-1], upto, ox, oy, scale, size)
+			number(sb, c.Strokes[upto-1], upto, fr)
 		}
 	case ModeTrace:
 		for _, s := range c.Strokes {
@@ -146,13 +148,42 @@ func strokePath(sb *strings.Builder, s Stroke, ox, oy, scale, width float64, col
 		s.P.D(ox, oy, scale), col, f(width))
 }
 
-func number(sb *strings.Builder, s Stroke, n int, ox, oy, scale, size float64) {
-	px := ox + s.P.Start.X*scale
-	py := oy + s.P.Start.Y*scale
-	fmt.Fprintf(sb, `<circle cx="%s" cy="%s" r="%s" fill="%s"/>`+"\n", f(px), f(py), f(size*0.025), colNew)
-	// FIXME numbers sit right on the start point, see #7
+// frame is where a cell sits on the page and how glyph units map into it.
+type frame struct {
+	x, y, size float64 // cell corner and edge
+	ox, oy     float64 // glyph origin (cell corner + padding)
+	scale      float64 // mm per glyph unit
+}
+
+// labelPos puts the stroke number beside the start point: off to the left of
+// the direction of travel and a bit behind the start, then pulled back inside
+// the cell if that pushed it over the border.
+func labelPos(s Stroke, fr frame) (float64, float64) {
+	px := fr.ox + s.P.Start.X*fr.scale
+	py := fr.oy + s.P.Start.Y*fr.scale
+	d := s.P.StartDir()
+
+	side := fr.size * 0.09
+	back := fr.size * 0.04
+	// left of travel on screen (y points down) is (dy, -dx)
+	lx := px - d.X*back + d.Y*side
+	ly := py - d.Y*back - d.X*side
+
+	half := fr.size * 0.14 * 0.4
+	lx = math.Max(fr.x+half, math.Min(fr.x+fr.size-half, lx))
+	ly = math.Max(fr.y+half, math.Min(fr.y+fr.size-half, ly))
+	return lx, ly
+}
+
+func number(sb *strings.Builder, s Stroke, n int, fr frame) {
+	px := fr.ox + s.P.Start.X*fr.scale
+	py := fr.oy + s.P.Start.Y*fr.scale
+	fmt.Fprintf(sb, `<circle cx="%s" cy="%s" r="%s" fill="%s"/>`+"\n", f(px), f(py), f(fr.size*0.025), colNew)
+	lx, ly := labelPos(s, fr)
+	fs := fr.size * 0.14
+	// baseline sits a bit below the middle of the digit
 	fmt.Fprintf(sb, `<text x="%s" y="%s" font-size="%s" fill="%s" font-family="sans-serif" text-anchor="middle">%d</text>`+"\n",
-		f(px), f(py), f(size*0.14), colNew, n)
+		f(lx), f(ly+fs*0.35), f(fs), colNew, n)
 }
 
 func f(v float64) string {

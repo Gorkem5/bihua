@@ -61,6 +61,38 @@ func TestGridLines(t *testing.T) {
 	}
 }
 
+func TestLabelPos(t *testing.T) {
+	c := testChar(t)
+	fr := frame{x: 10, y: 10, size: 20, ox: 11.6, oy: 11.6, scale: 0.168}
+
+	// heng starts at the left and goes right: label goes above the start
+	px := fr.ox + c.Strokes[0].P.Start.X*fr.scale
+	py := fr.oy + c.Strokes[0].P.Start.Y*fr.scale
+	lx, ly := labelPos(c.Strokes[0], fr)
+	if ly >= py || lx > px {
+		t.Errorf("heng label at (%.2f,%.2f), start (%.2f,%.2f)", lx, ly, px, py)
+	}
+
+	// shu starts at the top going down: label goes to the right of the start
+	px = fr.ox + c.Strokes[1].P.Start.X*fr.scale
+	lx, _ = labelPos(c.Strokes[1], fr)
+	if lx <= px {
+		t.Errorf("shu label x=%.2f, start x=%.2f", lx, px)
+	}
+}
+
+func TestLabelStaysInCell(t *testing.T) {
+	gs, _ := glyph.Parse(strings.NewReader("char 点\n dian M 0 0 L 20 20\n pie M 100 100 L 80 80\nend\n"))
+	c, _ := FromGlyph(gs[0])
+	fr := frame{x: 10, y: 10, size: 20, ox: 11.6, oy: 11.6, scale: 0.168}
+	for i, s := range c.Strokes {
+		lx, ly := labelPos(s, fr)
+		if lx < fr.x || ly < fr.y || lx > fr.x+fr.size || ly > fr.y+fr.size {
+			t.Errorf("stroke %d: label (%.2f, %.2f) outside the cell", i, lx, ly)
+		}
+	}
+}
+
 func TestModes(t *testing.T) {
 	c := testChar(t)
 	if n := strings.Count(render(c, GridNone, ModeRef, 0), "<path"); n != 2 {
