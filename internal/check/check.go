@@ -79,8 +79,8 @@ func Glyphs(gs []glyph.Glyph) []Problem {
 			if lo.X < 0 || lo.Y < 0 || hi.X > 100 || hi.Y > 100 {
 				add(s.Line, g.Char, Error, "stroke %d leaves the 0..100 box", i+1)
 			}
-			if p.Length() < minLength {
-				add(s.Line, g.Char, Warning, "stroke %d is very short (%.1f units)", i+1, p.Length())
+			if n := p.Length(); n < minLength {
+				add(s.Line, g.Char, Warning, "stroke %d is very short (%.1f units)", i+1, n)
 			}
 		}
 	}

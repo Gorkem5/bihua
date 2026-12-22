@@ -133,7 +133,10 @@ func cmdSheet(args []string, stdout, stderr io.Writer) int {
 
 	byRune := map[rune]glyph.Glyph{}
 	for _, g := range gs {
-		byRune[g.Char] = g
+		// first definition wins, same as what check reports
+		if _, dup := byRune[g.Char]; !dup {
+			byRune[g.Char] = g
+		}
 	}
 	var picked []glyph.Glyph
 	if *chars == "" {
