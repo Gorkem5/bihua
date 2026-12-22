@@ -1,0 +1,75 @@
+package sheet
+
+import (
+	"strings"
+	"testing"
+
+	"github.com/Gorkem5/bihua/internal/glyph"
+)
+
+func testChar(t *testing.T) Char {
+	t.Helper()
+	gs, err := glyph.Parse(strings.NewReader(`
+char 十 "ten"
+  heng M 15 50 L 85 50
+  shu  M 50 15 L 50 88
+end
+`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	c, err := FromGlyph(gs[0])
+	if err != nil {
+		t.Fatal(err)
+	}
+	return c
+}
+
+func render(c Char, g Grid, m Mode, upto int) string {
+	var sb strings.Builder
+	drawCell(&sb, 10, 10, 20, g, m, c, upto)
+	return sb.String()
+}
+
+func TestParseGrid(t *testing.T) {
+	for in, want := range map[string]Grid{"mi": GridMi, "TIAN": GridTian, "hui": GridHui, "": GridNone} {
+		got, err := ParseGrid(in)
+		if err != nil || got != want {
+			t.Errorf("%q: %v %v", in, got, err)
+		}
+	}
+	if _, err := ParseGrid("diamond"); err == nil {
+		t.Error("expected error")
+	}
+}
+
+func TestGridLines(t *testing.T) {
+	c := testChar(t)
+	count := func(g Grid) int { return strings.Count(render(c, g, ModeBlank, 0), "<line") }
+	if count(GridNone) != 0 || count(GridTian) != 2 || count(GridMi) != 4 {
+		t.Errorf("line counts: none=%d tian=%d mi=%d", count(GridNone), count(GridTian), count(GridMi))
+	}
+	if !strings.Contains(render(c, GridHui, ModeBlank, 0), "stroke-dasharray") {
+		t.Error("hui grid should draw dashed inner square")
+	}
+}
+
+func TestModes(t *testing.T) {
+	c := testChar(t)
+	if n := strings.Count(render(c, GridNone, ModeRef, 0), "<path"); n != 2 {
+		t.Errorf("ref paths = %d", n)
+	}
+	if n := strings.Count(render(c, GridNone, ModeStep, 1), "<path"); n != 1 {
+		t.Errorf("step 1 paths = %d", n)
+	}
+	step2 := render(c, GridNone, ModeStep, 2)
+	if strings.Count(step2, "<path") != 2 || !strings.Contains(step2, ">2</text>") {
+		t.Errorf("step 2 output:\n%s", step2)
+	}
+	if strings.Contains(render(c, GridNone, ModeTrace, 0), "<text") {
+		t.Error("trace cells should not be numbered")
+	}
+	if strings.Contains(render(c, GridNone, ModeBlank, 0), "<path") {
+		t.Error("blank cell has ink")
+	}
+}
