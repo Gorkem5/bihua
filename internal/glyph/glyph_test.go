@@ -38,6 +38,21 @@ func TestParse(t *testing.T) {
 	}
 }
 
+func TestGeometry(t *testing.T) {
+	gs, _ := Parse(strings.NewReader(sample))
+	for _, g := range gs {
+		for _, s := range g.Strokes {
+			if _, err := s.Geometry(); err != nil {
+				t.Errorf("%c %s: %v", g.Char, s.Kind, err)
+			}
+		}
+	}
+	bad := Stroke{Kind: "heng", Path: "L 1 2", Line: 7}
+	if _, err := bad.Geometry(); err == nil {
+		t.Error("expected error for path without M")
+	}
+}
+
 func TestHashInName(t *testing.T) {
 	gs, err := Parse(strings.NewReader("char 一 \"item #1\" # real comment\n heng M 10 50 L 90 50\nend\n"))
 	if err != nil {

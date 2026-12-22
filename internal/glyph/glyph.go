@@ -13,12 +13,23 @@ import (
 	"io"
 	"strconv"
 	"strings"
+
+	"github.com/Gorkem5/bihua/internal/path"
 )
 
 type Stroke struct {
 	Kind string // heng, shu, pie ...
 	Path string // raw path data, parsed later
 	Line int    // source line, for error messages
+}
+
+// Geometry parses the raw path data.
+func (s Stroke) Geometry() (path.Path, error) {
+	p, err := path.Parse(s.Path)
+	if err != nil {
+		return p, &ParseError{s.Line, err.Error()}
+	}
+	return p, nil
 }
 
 type Glyph struct {
