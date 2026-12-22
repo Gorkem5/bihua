@@ -49,8 +49,15 @@ func TestGridLines(t *testing.T) {
 	if count(GridNone) != 0 || count(GridTian) != 2 || count(GridMi) != 4 {
 		t.Errorf("line counts: none=%d tian=%d mi=%d", count(GridNone), count(GridTian), count(GridMi))
 	}
-	if !strings.Contains(render(c, GridHui, ModeBlank, 0), "stroke-dasharray") {
-		t.Error("hui grid should draw dashed inner square")
+	// border + inner square
+	if n := strings.Count(render(c, GridHui, ModeBlank, 0), "<rect"); n != 2 {
+		t.Errorf("hui grid should have 2 rects, got %d", n)
+	}
+	if n := strings.Count(render(c, GridMi, ModeBlank, 0), "<rect"); n != 1 {
+		t.Errorf("mi grid should only have the border rect, got %d", n)
+	}
+	if strings.Contains(render(c, GridNone, ModeStep, -3), "<path") {
+		t.Error("negative step should draw nothing")
 	}
 }
 

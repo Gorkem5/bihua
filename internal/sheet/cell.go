@@ -98,6 +98,9 @@ func drawCell(sb *strings.Builder, x, y, size float64, grid Grid, mode Mode, c C
 		if upto > len(c.Strokes) {
 			upto = len(c.Strokes)
 		}
+		if upto < 0 {
+			upto = 0
+		}
 		for i := 0; i < upto; i++ {
 			col := colPast
 			if i == upto-1 {
