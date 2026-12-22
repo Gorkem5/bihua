@@ -64,6 +64,34 @@ func TestSheetFirstDuplicateWins(t *testing.T) {
 	}
 }
 
+// regression test for #15
+func TestStalePagesRemoved(t *testing.T) {
+	dir := t.TempDir()
+	prefix := filepath.Join(dir, "out")
+	// small cells + all chars gives several pages
+	if code, _, errs := runCmd("sheet", "-trace", "20", "-cols", "10", "-cell", "17", "-o", prefix, glyphs); code != 0 {
+		t.Fatal(errs)
+	}
+	if _, err := os.Stat(prefix + "-02.svg"); err != nil {
+		t.Fatalf("expected a second page: %v", err)
+	}
+	unrelated := filepath.Join(dir, "out-notes.svg")
+	os.WriteFile(unrelated, []byte("x"), 0o644)
+
+	if code, _, errs := runCmd("sheet", "-chars", "一", "-o", prefix, glyphs); code != 0 {
+		t.Fatal(errs)
+	}
+	if _, err := os.Stat(prefix + "-02.svg"); !os.IsNotExist(err) {
+		t.Errorf("stale page still there (err=%v)", err)
+	}
+	if _, err := os.Stat(prefix + "-01.svg"); err != nil {
+		t.Errorf("first page missing: %v", err)
+	}
+	if _, err := os.Stat(unrelated); err != nil {
+		t.Errorf("unrelated file was removed: %v", err)
+	}
+}
+
 func TestSheetWritesFiles(t *testing.T) {
 	dir := t.TempDir()
 	prefix := filepath.Join(dir, "out")

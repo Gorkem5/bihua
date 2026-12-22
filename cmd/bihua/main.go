@@ -6,6 +6,7 @@ import (
 	"io"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 
 	"github.com/Gorkem5/bihua/internal/check"
@@ -173,13 +174,43 @@ func cmdSheet(args []string, stdout, stderr io.Writer) int {
 			return 1
 		}
 	}
+	prefix := strings.TrimSuffix(*out, ".svg")
+	written := map[string]bool{}
 	for i, p := range pages {
-		name := fmt.Sprintf("%s-%02d.svg", strings.TrimSuffix(*out, ".svg"), i+1)
+		name := fmt.Sprintf("%s-%02d.svg", prefix, i+1)
 		if err := os.WriteFile(name, []byte(p), 0o644); err != nil {
 			fmt.Fprintln(stderr, "bihua:", err)
 			return 1
 		}
+		written[filepath.Clean(name)] = true
 		fmt.Fprintln(stdout, name)
 	}
+	if err := removeStale(prefix, written); err != nil {
+		fmt.Fprintln(stderr, "bihua: warning:", err)
+	}
 	return 0
+}
+
+// removeStale deletes <prefix>-NN.svg files left over from an earlier,
+// longer run so that globbing the prefix only prints the current pages.
+func removeStale(prefix string, written map[string]bool) error {
+	dir := filepath.Dir(prefix)
+	re := regexp.MustCompile("^" + regexp.QuoteMeta(filepath.Base(prefix)) + `-\d{2,}\.svg$`)
+	entries, err := os.ReadDir(dir)
+	if err != nil {
+		return err
+	}
+	for _, e := range entries {
+		if e.IsDir() || !re.MatchString(e.Name()) {
+			continue
+		}
+		p := filepath.Join(dir, e.Name())
+		if written[p] {
+			continue
+		}
+		if err := os.Remove(p); err != nil {
+			return err
+		}
+	}
+	return nil
 }
