@@ -89,6 +89,8 @@ func Parse(s string) (Path, error) {
 	return p, nil
 }
 
+// Note: everything below assumes the Path came from Parse (at least one
+// segment). A zero Path will panic.
 func (p Path) End() Point {
 	last := p.Segs[len(p.Segs)-1]
 	return last.Pts[len(last.Pts)-1]
@@ -108,6 +110,9 @@ func (p Path) StartDir() Point {
 
 // Flatten turns curves into line pieces, steps per curve segment.
 func (p Path) Flatten(steps int) []Point {
+	if steps < 1 {
+		steps = 1
+	}
 	pts := []Point{p.Start}
 	cur := p.Start
 	for _, s := range p.Segs {

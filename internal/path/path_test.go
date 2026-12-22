@@ -74,4 +74,22 @@ func TestD(t *testing.T) {
 	if got := p.D(5, 5, 2); got != "M25 25 L 45 65" {
 		t.Errorf("D = %q", got)
 	}
+	q, _ := Parse("M 0 0 Q 10 10 20 0")
+	if got := q.D(0, 0, 0.5); got != "M0 0 Q 5 5 10 0" {
+		t.Errorf("D = %q", got)
+	}
+}
+
+func TestFlattenClamp(t *testing.T) {
+	p, _ := Parse("M 0 0 Q 10 10 20 0")
+	pts := p.Flatten(0)
+	if len(pts) != 2 || math.IsNaN(pts[1].X) {
+		t.Errorf("got %+v", pts)
+	}
+}
+
+func TestNoExponents(t *testing.T) {
+	if _, err := Parse("M 1e-3 2 L 3 4"); err == nil {
+		t.Error("scientific notation is not supported, expected error")
+	}
 }
